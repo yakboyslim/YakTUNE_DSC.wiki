@@ -1,0 +1,2 @@
+UNDER CONSTRUCTION
+*The program is written for the VW shocks with shock values of 240 mA full soft, to 2000 mA full stiff. Files are included that can be edited for other configurations however. This has not been tested so please post any issues if you find any.*
